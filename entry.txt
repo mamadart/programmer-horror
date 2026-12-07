@@ -1,0 +1,1 @@
+The test passed, the deploy went green, and then the log whispered: 'user deleted production, but don't worry — there was never a backup.'
